@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-01T05:51:39.932Z",
+  "generated": "2026-12-02T13:08:25.932Z",
   "constellations": {
     "source": "CelesTrak GP element sets (OMM), https://celestrak.org",
-    "fetched": "2026-12-01T05:51:01.551Z",
+    "fetched": "2026-12-02T13:07:44.255Z",
     "total": 15263,
     "groups": {
       "starlink": {
-        "count": 11179,
+        "count": 11178,
         "celestrak": 11179,
         "duplicates": 0,
-        "dropped": 0,
+        "dropped": 1,
         "recent": 25
       },
       "iridium": {
@@ -34,8 +34,8 @@
         "recent": 0
       },
       "glonass": {
-        "count": 27,
-        "celestrak": 27,
+        "count": 28,
+        "celestrak": 28,
         "duplicates": 0,
         "dropped": 0,
         "recent": 1
@@ -76,22 +76,22 @@
         "recent": 17
       },
       "geo": {
-        "count": 545,
-        "celestrak": 554,
+        "count": 543,
+        "celestrak": 552,
         "duplicates": 9,
         "dropped": 0,
         "recent": 0
       },
       "debrisFy1c": {
-        "count": 1991,
-        "celestrak": 1991,
+        "count": 1992,
+        "celestrak": 1992,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
       },
       "debrisCosmos2251": {
-        "count": 582,
-        "celestrak": 582,
+        "count": 583,
+        "celestrak": 583,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
@@ -130,8 +130,8 @@
     "leapSeconds": "IERS Bulletin C 72 (2026-07-06)"
   },
   "files": {
-    "orbits.json": 1037642,
-    "catalog.json": 947000,
+    "orbits.json": 1039720,
+    "catalog.json": 946152,
     "spacecraft.json": 114614
   }
 }
