@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T14:32:40.663Z",
+  "generated": "2026-12-16T22:39:58.005Z",
   "constellations": {
     "source": "CelesTrak GP element sets (OMM), https://celestrak.org",
-    "fetched": "2026-12-15T23:19:06.375Z",
-    "total": 15273,
+    "fetched": "2026-12-16T22:39:21.387Z",
+    "total": 15272,
     "groups": {
       "starlink": {
-        "count": 11148,
-        "celestrak": 11149,
+        "count": 11145,
+        "celestrak": 11145,
         "duplicates": 0,
-        "dropped": 1,
+        "dropped": 0,
         "recent": 0
       },
       "iridium": {
@@ -83,8 +83,8 @@
         "recent": 0
       },
       "debrisFy1c": {
-        "count": 1992,
-        "celestrak": 1992,
+        "count": 1994,
+        "celestrak": 1994,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
@@ -130,8 +130,8 @@
     "leapSeconds": "IERS Bulletin C 72 (2026-07-06)"
   },
   "files": {
-    "orbits.json": 1039288,
-    "catalog.json": 945718,
+    "orbits.json": 1033138,
+    "catalog.json": 941073,
     "spacecraft.json": 114614
   }
 }
