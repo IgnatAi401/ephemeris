@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-20T19:23:28.531Z",
+  "generated": "2026-12-21T10:45:46.706Z",
   "constellations": {
     "source": "CelesTrak GP element sets (OMM), https://celestrak.org",
-    "fetched": "2026-12-20T19:22:49.899Z",
-    "total": 15267,
+    "fetched": "2026-12-21T10:45:11.299Z",
+    "total": 15265,
     "groups": {
       "starlink": {
-        "count": 11138,
-        "celestrak": 11140,
+        "count": 11137,
+        "celestrak": 11137,
         "duplicates": 0,
-        "dropped": 2,
+        "dropped": 0,
         "recent": 0
       },
       "iridium": {
@@ -73,7 +73,7 @@
         "celestrak": 257,
         "duplicates": 0,
         "dropped": 0,
-        "recent": 17
+        "recent": 9
       },
       "geo": {
         "count": 541,
@@ -83,15 +83,15 @@
         "recent": 0
       },
       "debrisFy1c": {
-        "count": 1996,
-        "celestrak": 1996,
+        "count": 1995,
+        "celestrak": 1995,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
       },
       "debrisCosmos2251": {
-        "count": 578,
-        "celestrak": 578,
+        "count": 580,
+        "celestrak": 580,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
@@ -104,22 +104,20 @@
         "recent": 0
       },
       "recent": {
-        "count": 135,
-        "celestrak": 155,
-        "duplicates": 20,
+        "count": 133,
+        "celestrak": 145,
+        "duplicates": 12,
         "dropped": 0,
-        "recent": 135
+        "recent": 133
       }
     }
   },
   "spacecraft": {
     "source": "JPL Horizons, https://ssd.jpl.nasa.gov/horizons/",
-    "fetched": "2026-11-16T11:34:15.458Z",
-    "start": "2026-10-26T06:00:00.000Z",
-    "stop": "2026-12-16T06:00:00.000Z",
-    "stops": {
-      "soho": "2026-12-14T18:00:00.000Z"
-    },
+    "fetched": "2026-12-21T10:45:44.866Z",
+    "start": "2026-11-30T06:00:00.000Z",
+    "stop": "2027-01-20T06:00:00.000Z",
+    "stops": {},
     "tracks": [
       "soho",
       "jwst",
@@ -130,8 +128,8 @@
     "leapSeconds": "IERS Bulletin C 72 (2026-07-06)"
   },
   "files": {
-    "orbits.json": 1027433,
-    "catalog.json": 937341,
-    "spacecraft.json": 114614
+    "orbits.json": 1037004,
+    "catalog.json": 947504,
+    "spacecraft.json": 115063
   }
 }
