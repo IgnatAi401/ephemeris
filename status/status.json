@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-27T19:52:13.157Z",
+  "generated": "2026-12-28T11:44:02.533Z",
   "constellations": {
     "source": "CelesTrak GP element sets (OMM), https://celestrak.org",
-    "fetched": "2026-12-27T19:51:29.528Z",
-    "total": 15291,
+    "fetched": "2026-12-28T11:43:21.456Z",
+    "total": 15286,
     "groups": {
       "starlink": {
-        "count": 11151,
-        "celestrak": 11154,
+        "count": 11150,
+        "celestrak": 11152,
         "duplicates": 0,
-        "dropped": 3,
+        "dropped": 2,
         "recent": 24
       },
       "iridium": {
@@ -76,15 +76,15 @@
         "recent": 18
       },
       "geo": {
-        "count": 542,
-        "celestrak": 551,
+        "count": 541,
+        "celestrak": 550,
         "duplicates": 9,
         "dropped": 0,
         "recent": 0
       },
       "debrisFy1c": {
-        "count": 1993,
-        "celestrak": 1993,
+        "count": 1994,
+        "celestrak": 1994,
         "duplicates": 0,
         "dropped": 0,
         "recent": 0
@@ -104,19 +104,19 @@
         "recent": 0
       },
       "recent": {
-        "count": 135,
-        "celestrak": 178,
+        "count": 131,
+        "celestrak": 174,
         "duplicates": 43,
         "dropped": 0,
-        "recent": 135
+        "recent": 131
       }
     }
   },
   "spacecraft": {
     "source": "JPL Horizons, https://ssd.jpl.nasa.gov/horizons/",
-    "fetched": "2026-12-21T10:45:44.866Z",
-    "start": "2026-11-30T06:00:00.000Z",
-    "stop": "2027-01-20T06:00:00.000Z",
+    "fetched": "2026-12-28T11:43:59.856Z",
+    "start": "2026-12-07T06:00:00.000Z",
+    "stop": "2027-01-27T06:00:00.000Z",
     "stops": {},
     "tracks": [
       "soho",
@@ -128,8 +128,8 @@
     "leapSeconds": "IERS Bulletin C 72 (2026-07-06)"
   },
   "files": {
-    "orbits.json": 1036732,
-    "catalog.json": 947919,
-    "spacecraft.json": 115063
+    "orbits.json": 1041728,
+    "catalog.json": 949819,
+    "spacecraft.json": 114998
   }
 }
